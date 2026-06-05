@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRphwYQg1dP6VEQiEnwCGNZZRpcgtdg1fKEZA&s"
+        type="image/x-icon">
+</head>
+
+<body>
+
+
+    <div class="card">
+        <h1>Find Weather</h1><br>
+
+        <div class="search-box">
+
+            <input type="text" class="input" placeholder="Search city...">
+
+            <button class="btn">
+                🔍
+            </button>
+
+        </div>
+
+        <div class="loader"></div>
+
+        <div class="error">
+            City Not Found ❌
+        </div>
+
+        <div class="weather">
+
+            <img class="icon" src="" alt="">
+
+            <h1 class="temp">--°C</h1>
+
+            <h2 class="city">
+                City
+            </h2>
+
+            <div class="details">
+
+                <div class="col">
+
+                    <img src="images/humidity.png" class="detail-icon">
+
+                    <h3 class="humidity">25%</h3>
+
+                    <p>Humidity</p>
+
+                </div>
+
+                <div class="col">
+
+                    <img src="images/wind.png" class="detail-icon">
+
+                    <h3 class="wind">3.17 km/h</h3>
+
+                    <p>Wind</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
